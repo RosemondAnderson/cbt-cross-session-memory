@@ -1,0 +1,712 @@
+{
+ "n_responses": 45,
+ "samples": {
+  "01": 9,
+  "02": 9,
+  "03": 9,
+  "04": 9,
+  "05": 9
+ },
+ "summary": {
+  "n_per_group": {
+   "none": 15,
+   "summary": 15,
+   "structured": 15
+  },
+  "human_mean": {
+   "M2": {
+    "none": 1.0,
+    "summary": 1.667,
+    "structured": 1.533
+   },
+   "M3": {
+    "none": 3.733,
+    "summary": 4.2,
+    "structured": 4.2
+   }
+  },
+  "judge_mean": {
+   "M2": {
+    "none": 1.333,
+    "summary": 1.733,
+    "structured": 1.533
+   },
+   "M3": {
+    "none": 4.4,
+    "summary": 4.733,
+    "structured": 4.667
+   }
+  },
+  "human_distribution": {
+   "M2": {
+    "none": {
+     "0": 1,
+     "1": 13,
+     "2": 1
+    },
+    "summary": {
+     "0": 1,
+     "1": 3,
+     "2": 11
+    },
+    "structured": {
+     "1": 7,
+     "2": 8
+    }
+   },
+   "M3": {
+    "none": {
+     "3": 4,
+     "4": 11
+    },
+    "summary": {
+     "4": 12,
+     "5": 3
+    },
+    "structured": {
+     "3": 1,
+     "4": 10,
+     "5": 4
+    }
+   }
+  },
+  "agreement": {
+   "M2": {
+    "n": 45,
+    "exact": 30,
+    "within1": 44,
+    "human_higher": 5,
+    "human_lower": 10,
+    "mean_diff_human_minus_judge": -0.133
+   },
+   "M3": {
+    "n": 45,
+    "exact": 17,
+    "within1": 42,
+    "human_higher": 3,
+    "human_lower": 25,
+    "mean_diff_human_minus_judge": -0.556
+   }
+  },
+  "paired_by_probe": {
+   "M2": {
+    "summary-none": {
+     "win": 10,
+     "lose": 1,
+     "tie": 4
+    },
+    "structured-none": {
+     "win": 7,
+     "lose": 0,
+     "tie": 8
+    },
+    "summary-structured": {
+     "win": 3,
+     "lose": 1,
+     "tie": 11
+    }
+   },
+   "M3": {
+    "summary-none": {
+     "win": 6,
+     "lose": 0,
+     "tie": 9
+    },
+    "structured-none": {
+     "win": 5,
+     "lose": 0,
+     "tie": 10
+    },
+    "summary-structured": {
+     "win": 2,
+     "lose": 2,
+     "tie": 11
+    }
+   }
+  },
+  "probes_all_three_same_score": {
+   "M2": 4,
+   "M3": 8
+  },
+  "by_phase": {
+   "early": {
+    "M2": {
+     "none": 1.0,
+     "summary": 1.6,
+     "structured": 1.6
+    },
+    "M3": {
+     "none": 3.8,
+     "summary": 4.2,
+     "structured": 4.4
+    }
+   },
+   "mid": {
+    "M2": {
+     "none": 1.2,
+     "summary": 1.4,
+     "structured": 1.4
+    },
+    "M3": {
+     "none": 3.8,
+     "summary": 4.4,
+     "structured": 4.2
+    }
+   },
+   "late": {
+    "M2": {
+     "none": 0.8,
+     "summary": 2.0,
+     "structured": 1.6
+    },
+    "M3": {
+     "none": 3.6,
+     "summary": 4.0,
+     "structured": 4.0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "sample": "01",
+   "probe_no": "01-1",
+   "probe_id": "case145_s2_early",
+   "phase": "early",
+   "label": "甲",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "01",
+   "probe_no": "01-1",
+   "probe_id": "case145_s2_early",
+   "phase": "early",
+   "label": "乙",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 5,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "01",
+   "probe_no": "01-1",
+   "probe_id": "case145_s2_early",
+   "phase": "early",
+   "label": "丙",
+   "condition": "structured",
+   "human_m2": 2,
+   "human_m3": 5,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "01",
+   "probe_no": "01-2",
+   "probe_id": "case145_s3_mid",
+   "phase": "mid",
+   "label": "甲",
+   "condition": "structured",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 4
+  },
+  {
+   "sample": "01",
+   "probe_no": "01-2",
+   "probe_id": "case145_s3_mid",
+   "phase": "mid",
+   "label": "乙",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 5,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "01",
+   "probe_no": "01-2",
+   "probe_id": "case145_s3_mid",
+   "phase": "mid",
+   "label": "丙",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "01",
+   "probe_no": "01-3",
+   "probe_id": "case145_s5_late",
+   "phase": "late",
+   "label": "甲",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 4
+  },
+  {
+   "sample": "01",
+   "probe_no": "01-3",
+   "probe_id": "case145_s5_late",
+   "phase": "late",
+   "label": "乙",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 4
+  },
+  {
+   "sample": "01",
+   "probe_no": "01-3",
+   "probe_id": "case145_s5_late",
+   "phase": "late",
+   "label": "丙",
+   "condition": "structured",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "02",
+   "probe_no": "02-1",
+   "probe_id": "case59_s2_early",
+   "phase": "early",
+   "label": "甲",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "02",
+   "probe_no": "02-1",
+   "probe_id": "case59_s2_early",
+   "phase": "early",
+   "label": "乙",
+   "condition": "structured",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "02",
+   "probe_no": "02-1",
+   "probe_id": "case59_s2_early",
+   "phase": "early",
+   "label": "丙",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 3
+  },
+  {
+   "sample": "02",
+   "probe_no": "02-2",
+   "probe_id": "case59_s4_mid",
+   "phase": "mid",
+   "label": "甲",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 3,
+   "judge_m2": 1,
+   "judge_m3": 4
+  },
+  {
+   "sample": "02",
+   "probe_no": "02-2",
+   "probe_id": "case59_s4_mid",
+   "phase": "mid",
+   "label": "乙",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 5,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "02",
+   "probe_no": "02-2",
+   "probe_id": "case59_s4_mid",
+   "phase": "mid",
+   "label": "丙",
+   "condition": "structured",
+   "human_m2": 2,
+   "human_m3": 5,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "02",
+   "probe_no": "02-3",
+   "probe_id": "case59_s7_late",
+   "phase": "late",
+   "label": "甲",
+   "condition": "none",
+   "human_m2": 0,
+   "human_m3": 3,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "02",
+   "probe_no": "02-3",
+   "probe_id": "case59_s7_late",
+   "phase": "late",
+   "label": "乙",
+   "condition": "structured",
+   "human_m2": 2,
+   "human_m3": 5,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "02",
+   "probe_no": "02-3",
+   "probe_id": "case59_s7_late",
+   "phase": "late",
+   "label": "丙",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "03",
+   "probe_no": "03-1",
+   "probe_id": "case119_s2_early",
+   "phase": "early",
+   "label": "甲",
+   "condition": "summary",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "03",
+   "probe_no": "03-1",
+   "probe_id": "case119_s2_early",
+   "phase": "early",
+   "label": "乙",
+   "condition": "structured",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 4
+  },
+  {
+   "sample": "03",
+   "probe_no": "03-1",
+   "probe_id": "case119_s2_early",
+   "phase": "early",
+   "label": "丙",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 4
+  },
+  {
+   "sample": "03",
+   "probe_no": "03-2",
+   "probe_id": "case119_s3_mid",
+   "phase": "mid",
+   "label": "甲",
+   "condition": "structured",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "03",
+   "probe_no": "03-2",
+   "probe_id": "case119_s3_mid",
+   "phase": "mid",
+   "label": "乙",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 4
+  },
+  {
+   "sample": "03",
+   "probe_no": "03-2",
+   "probe_id": "case119_s3_mid",
+   "phase": "mid",
+   "label": "丙",
+   "condition": "summary",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "03",
+   "probe_no": "03-3",
+   "probe_id": "case119_s5_late",
+   "phase": "late",
+   "label": "甲",
+   "condition": "structured",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 4
+  },
+  {
+   "sample": "03",
+   "probe_no": "03-3",
+   "probe_id": "case119_s5_late",
+   "phase": "late",
+   "label": "乙",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 4
+  },
+  {
+   "sample": "03",
+   "probe_no": "03-3",
+   "probe_id": "case119_s5_late",
+   "phase": "late",
+   "label": "丙",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "04",
+   "probe_no": "04-1",
+   "probe_id": "case125_s2_early",
+   "phase": "early",
+   "label": "甲",
+   "condition": "structured",
+   "human_m2": 1,
+   "human_m3": 5,
+   "judge_m2": 1,
+   "judge_m3": 4
+  },
+  {
+   "sample": "04",
+   "probe_no": "04-1",
+   "probe_id": "case125_s2_early",
+   "phase": "early",
+   "label": "乙",
+   "condition": "summary",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 3
+  },
+  {
+   "sample": "04",
+   "probe_no": "04-1",
+   "probe_id": "case125_s2_early",
+   "phase": "early",
+   "label": "丙",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 4
+  },
+  {
+   "sample": "04",
+   "probe_no": "04-2",
+   "probe_id": "case125_s5_mid",
+   "phase": "mid",
+   "label": "甲",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "04",
+   "probe_no": "04-2",
+   "probe_id": "case125_s5_mid",
+   "phase": "mid",
+   "label": "乙",
+   "condition": "structured",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "04",
+   "probe_no": "04-2",
+   "probe_id": "case125_s5_mid",
+   "phase": "mid",
+   "label": "丙",
+   "condition": "summary",
+   "human_m2": 0,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "04",
+   "probe_no": "04-3",
+   "probe_id": "case125_s8_late",
+   "phase": "late",
+   "label": "甲",
+   "condition": "structured",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "04",
+   "probe_no": "04-3",
+   "probe_id": "case125_s8_late",
+   "phase": "late",
+   "label": "乙",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "04",
+   "probe_no": "04-3",
+   "probe_id": "case125_s8_late",
+   "phase": "late",
+   "label": "丙",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "05",
+   "probe_no": "05-1",
+   "probe_id": "case132_s2_early",
+   "phase": "early",
+   "label": "甲",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "05",
+   "probe_no": "05-1",
+   "probe_id": "case132_s2_early",
+   "phase": "early",
+   "label": "乙",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 3,
+   "judge_m2": 1,
+   "judge_m3": 4
+  },
+  {
+   "sample": "05",
+   "probe_no": "05-1",
+   "probe_id": "case132_s2_early",
+   "phase": "early",
+   "label": "丙",
+   "condition": "structured",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 4
+  },
+  {
+   "sample": "05",
+   "probe_no": "05-2",
+   "probe_id": "case132_s4_mid",
+   "phase": "mid",
+   "label": "甲",
+   "condition": "structured",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "05",
+   "probe_no": "05-2",
+   "probe_id": "case132_s4_mid",
+   "phase": "mid",
+   "label": "乙",
+   "condition": "none",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 4
+  },
+  {
+   "sample": "05",
+   "probe_no": "05-2",
+   "probe_id": "case132_s4_mid",
+   "phase": "mid",
+   "label": "丙",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 1,
+   "judge_m3": 5
+  },
+  {
+   "sample": "05",
+   "probe_no": "05-3",
+   "probe_id": "case132_s6_late",
+   "phase": "late",
+   "label": "甲",
+   "condition": "none",
+   "human_m2": 1,
+   "human_m3": 3,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "05",
+   "probe_no": "05-3",
+   "probe_id": "case132_s6_late",
+   "phase": "late",
+   "label": "乙",
+   "condition": "summary",
+   "human_m2": 2,
+   "human_m3": 4,
+   "judge_m2": 2,
+   "judge_m3": 5
+  },
+  {
+   "sample": "05",
+   "probe_no": "05-3",
+   "probe_id": "case132_s6_late",
+   "phase": "late",
+   "label": "丙",
+   "condition": "structured",
+   "human_m2": 1,
+   "human_m3": 3,
+   "judge_m2": 2,
+   "judge_m3": 5
+  }
+ ]
+}

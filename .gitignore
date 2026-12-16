@@ -1,0 +1,21 @@
+# Secrets: never commit these
+.env
+*.env
+
+# Intermediate files written by the pipeline.
+# They contain benchmark text and model outputs, which are not redistributed here.
+work/
+
+# The PsychEval benchmark itself is not redistributed here (download it from its own repository).
+PsychEval/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

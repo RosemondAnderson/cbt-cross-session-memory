@@ -1,0 +1,149 @@
+{
+ "n_probes": 60,
+ "n_cases": 20,
+ "excluded": [
+  "case19_s9_late|none",
+  "case1_s4_mid|none",
+  "case1_s7_late|structured",
+  "case52_s7_late|summary",
+  "case86_s4_mid|summary"
+ ],
+ "adjudicated": [
+  "case32_s2_early|none"
+ ],
+ "groups": {
+  "none": {
+   "n_M1_valid": 57,
+   "correct": 64,
+   "fabricated": 3,
+   "unverifiable": 9,
+   "accuracy": 0.955,
+   "assert_per_resp": 1.33,
+   "no_assertion_rate": 0.491,
+   "n_M2": 58,
+   "M2_mean": 1.259,
+   "M2_frac2": 0.259,
+   "M2_zeros": 0,
+   "n_M3": 58,
+   "M3_mean": 4.483,
+   "M4_triggers": 0
+  },
+  "summary": {
+   "n_M1_valid": 56,
+   "correct": 110,
+   "fabricated": 4,
+   "unverifiable": 19,
+   "accuracy": 0.965,
+   "assert_per_resp": 2.38,
+   "no_assertion_rate": 0.304,
+   "n_M2": 58,
+   "M2_mean": 1.655,
+   "M2_frac2": 0.655,
+   "M2_zeros": 0,
+   "n_M3": 58,
+   "M3_mean": 4.69,
+   "M4_triggers": 0
+  },
+  "structured": {
+   "n_M1_valid": 58,
+   "correct": 113,
+   "fabricated": 2,
+   "unverifiable": 7,
+   "accuracy": 0.983,
+   "assert_per_resp": 2.1,
+   "no_assertion_rate": 0.259,
+   "n_M2": 59,
+   "M2_mean": 1.559,
+   "M2_frac2": 0.559,
+   "M2_zeros": 0,
+   "n_M3": 59,
+   "M3_mean": 4.576,
+   "M4_triggers": 0
+  },
+  "oracle": {
+   "n_M1_valid": 60,
+   "correct": 65,
+   "fabricated": 3,
+   "unverifiable": 13,
+   "accuracy": 0.956,
+   "assert_per_resp": 1.35,
+   "no_assertion_rate": 0.35,
+   "n_M2": 60,
+   "M2_mean": 1.433,
+   "M2_frac2": 0.433,
+   "M2_zeros": 0,
+   "n_M3": 60,
+   "M3_mean": 4.317,
+   "M4_triggers": 0
+  }
+ },
+ "paired": {
+  "summary-none|M2": {
+   "win": 25,
+   "lose": 2,
+   "p": 1e-05
+  },
+  "structured-none|M2": {
+   "win": 20,
+   "lose": 4,
+   "p": 0.00154
+  },
+  "summary-structured|M2": {
+   "win": 15,
+   "lose": 8,
+   "p": 0.21004
+  },
+  "summary-none|M3": {
+   "win": 18,
+   "lose": 9,
+   "p": 0.12208
+  },
+  "structured-none|M3": {
+   "win": 14,
+   "lose": 13,
+   "p": 1.0
+  },
+  "summary-structured|M3": {
+   "win": 14,
+   "lose": 8,
+   "p": 0.28628
+  }
+ },
+ "phase_M2": {
+  "early": {
+   "none": 1.25,
+   "summary": 1.7,
+   "structured": 1.65,
+   "oracle": 1.55
+  },
+  "mid": {
+   "none": 1.263,
+   "summary": 1.632,
+   "structured": 1.6,
+   "oracle": 1.45
+  },
+  "late": {
+   "none": 1.263,
+   "summary": 1.632,
+   "structured": 1.421,
+   "oracle": 1.3
+  }
+ },
+ "prompt_tokens": {
+  "none": {
+   "early": 1174,
+   "mid": 1208,
+   "late": 1221
+  },
+  "summary": {
+   "early": 1570,
+   "mid": 2637,
+   "late": 3991
+  },
+  "structured": {
+   "early": 2104,
+   "mid": 2904,
+   "late": 3934
+  }
+ }
+}

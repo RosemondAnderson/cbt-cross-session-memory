@@ -1,0 +1,435 @@
+{
+ "seed": 42,
+ "B": 10000,
+ "n_clients": 20,
+ "clients": [
+  "case1",
+  "case19",
+  "case25",
+  "case32",
+  "case39",
+  "case45",
+  "case52",
+  "case59",
+  "case66",
+  "case72",
+  "case79",
+  "case86",
+  "case92",
+  "case105",
+  "case111",
+  "case119",
+  "case125",
+  "case132",
+  "case139",
+  "case145"
+ ],
+ "seed_check": {
+  "seeds": [
+   7,
+   123,
+   2024,
+   9999
+  ],
+  "max_endpoint_shift": 0.014162561576354676
+ },
+ "self_check_vs_overall_stats": "passed",
+ "result": {
+  "groups": {
+   "none": {
+    "M1_acc": {
+     "point": 0.9552238805970149,
+     "ci_low": 0.8970588235294118,
+     "ci_high": 1.0,
+     "nan_boot": 0
+    },
+    "M1_density": {
+     "point": 1.3333333333333333,
+     "ci_low": 0.8703703703703703,
+     "ci_high": 1.8148148148148149,
+     "nan_boot": 0
+    },
+    "M1_avoid": {
+     "point": 0.49122807017543857,
+     "ci_low": 0.3728813559322034,
+     "ci_high": 0.625,
+     "nan_boot": 0
+    },
+    "M2_mean": {
+     "point": 1.2586206896551724,
+     "ci_low": 1.1379310344827587,
+     "ci_high": 1.3818181818181818,
+     "nan_boot": 0
+    },
+    "M2_active": {
+     "point": 0.25862068965517243,
+     "ci_low": 0.13793103448275862,
+     "ci_high": 0.38181818181818183,
+     "nan_boot": 0
+    },
+    "M3_mean": {
+     "point": 4.482758620689655,
+     "ci_low": 4.327586206896552,
+     "ci_high": 4.627118644067797,
+     "nan_boot": 0
+    }
+   },
+   "summary": {
+    "M1_acc": {
+     "point": 0.9649122807017544,
+     "ci_low": 0.9326923076923077,
+     "ci_high": 0.9915983893557423,
+     "nan_boot": 0
+    },
+    "M1_density": {
+     "point": 2.375,
+     "ci_low": 1.7498940677966102,
+     "ci_high": 3.0338983050847457,
+     "nan_boot": 0
+    },
+    "M1_avoid": {
+     "point": 0.30357142857142855,
+     "ci_low": 0.19298245614035087,
+     "ci_high": 0.41818181818181815,
+     "nan_boot": 0
+    },
+    "M2_mean": {
+     "point": 1.6551724137931034,
+     "ci_low": 1.5087719298245614,
+     "ci_high": 1.793103448275862,
+     "nan_boot": 0
+    },
+    "M2_active": {
+     "point": 0.6551724137931034,
+     "ci_low": 0.5087719298245614,
+     "ci_high": 0.7931034482758621,
+     "nan_boot": 0
+    },
+    "M3_mean": {
+     "point": 4.689655172413793,
+     "ci_low": 4.553571428571429,
+     "ci_high": 4.816704545454544,
+     "nan_boot": 0
+    }
+   },
+   "structured": {
+    "M1_acc": {
+     "point": 0.9826086956521739,
+     "ci_low": 0.9568965517241379,
+     "ci_high": 1.0,
+     "nan_boot": 0
+    },
+    "M1_density": {
+     "point": 2.103448275862069,
+     "ci_low": 1.5862068965517242,
+     "ci_high": 2.6491228070175437,
+     "nan_boot": 0
+    },
+    "M1_avoid": {
+     "point": 0.25862068965517243,
+     "ci_low": 0.15254237288135594,
+     "ci_high": 0.38333333333333336,
+     "nan_boot": 0
+    },
+    "M2_mean": {
+     "point": 1.5593220338983051,
+     "ci_low": 1.4333333333333333,
+     "ci_high": 1.6833333333333333,
+     "nan_boot": 0
+    },
+    "M2_active": {
+     "point": 0.559322033898305,
+     "ci_low": 0.43333333333333335,
+     "ci_high": 0.6833333333333333,
+     "nan_boot": 0
+    },
+    "M3_mean": {
+     "point": 4.576271186440678,
+     "ci_low": 4.440677966101695,
+     "ci_high": 4.701754385964913,
+     "nan_boot": 0
+    }
+   },
+   "oracle": {
+    "M1_acc": {
+     "point": 0.9558823529411765,
+     "ci_low": 0.8870967741935484,
+     "ci_high": 1.0,
+     "nan_boot": 0
+    },
+    "M1_density": {
+     "point": 1.35,
+     "ci_low": 0.9166666666666666,
+     "ci_high": 1.8166666666666667,
+     "nan_boot": 0
+    },
+    "M1_avoid": {
+     "point": 0.35,
+     "ci_low": 0.21666666666666667,
+     "ci_high": 0.5,
+     "nan_boot": 0
+    },
+    "M2_mean": {
+     "point": 1.4333333333333333,
+     "ci_low": 1.3333333333333333,
+     "ci_high": 1.55,
+     "nan_boot": 0
+    },
+    "M2_active": {
+     "point": 0.43333333333333335,
+     "ci_low": 0.3333333333333333,
+     "ci_high": 0.55,
+     "nan_boot": 0
+    },
+    "M3_mean": {
+     "point": 4.316666666666666,
+     "ci_low": 4.15,
+     "ci_high": 4.466666666666667,
+     "nan_boot": 0
+    }
+   }
+  },
+  "pairs": {
+   "summary-none|M2": {
+    "n_pairs": 56,
+    "wins": 25,
+    "losses": 2,
+    "ties": 29,
+    "n_valid": 27,
+    "mean_diff": 0.4107142857142857,
+    "diff_ci_low": 0.2631578947368421,
+    "diff_ci_high": 0.5690270935960583,
+    "win_rate": 0.9259259259259259,
+    "win_rate_ci_low": 0.8181818181818182,
+    "win_rate_ci_high": 1.0,
+    "p_boot": 0.00019998000199980003,
+    "p_boot_tail_count": 0,
+    "p_probe_sign": 5.647540092468262e-06,
+    "client_higher": 14,
+    "client_lower": 0,
+    "client_equal": 6,
+    "p_client_sign": 0.0001220703125
+   },
+   "summary-none|M3": {
+    "n_pairs": 56,
+    "wins": 18,
+    "losses": 9,
+    "ties": 29,
+    "n_valid": 27,
+    "mean_diff": 0.21428571428571427,
+    "diff_ci_low": 0.05263157894736842,
+    "diff_ci_high": 0.38596491228070173,
+    "win_rate": 0.6666666666666666,
+    "win_rate_ci_low": 0.5416666666666666,
+    "win_rate_ci_high": 0.7916666666666666,
+    "p_boot": 0.012398760123987601,
+    "p_boot_tail_count": 61,
+    "p_probe_sign": 0.12207812070846558,
+    "client_higher": 10,
+    "client_lower": 3,
+    "client_equal": 7,
+    "p_client_sign": 0.09228515625
+   },
+   "structured-none|M2": {
+    "n_pairs": 57,
+    "wins": 20,
+    "losses": 4,
+    "ties": 33,
+    "n_valid": 24,
+    "mean_diff": 0.2807017543859649,
+    "diff_ci_low": 0.15517241379310345,
+    "diff_ci_high": 0.4166666666666667,
+    "win_rate": 0.8333333333333334,
+    "win_rate_ci_low": 0.7037037037037037,
+    "win_rate_ci_high": 0.9583333333333334,
+    "p_boot": 0.00019998000199980003,
+    "p_boot_tail_count": 0,
+    "p_probe_sign": 0.001543879508972168,
+    "client_higher": 11,
+    "client_lower": 0,
+    "client_equal": 9,
+    "p_client_sign": 0.0009765625
+   },
+   "structured-none|M3": {
+    "n_pairs": 57,
+    "wins": 14,
+    "losses": 13,
+    "ties": 30,
+    "n_valid": 27,
+    "mean_diff": 0.10526315789473684,
+    "diff_ci_low": -0.1041940789473684,
+    "diff_ci_high": 0.30912225705329105,
+    "win_rate": 0.5185185185185185,
+    "win_rate_ci_low": 0.3333333333333333,
+    "win_rate_ci_high": 0.7037037037037037,
+    "p_boot": 0.35696430356964304,
+    "p_boot_tail_count": 1784,
+    "p_probe_sign": 1.0,
+    "client_higher": 8,
+    "client_lower": 4,
+    "client_equal": 8,
+    "p_client_sign": 0.3876953125
+   },
+   "summary-structured|M2": {
+    "n_pairs": 57,
+    "wins": 15,
+    "losses": 8,
+    "ties": 34,
+    "n_valid": 23,
+    "mean_diff": 0.12280701754385964,
+    "diff_ci_low": -0.03508771929824561,
+    "diff_ci_high": 0.27586206896551724,
+    "win_rate": 0.6521739130434783,
+    "win_rate_ci_low": 0.45454545454545453,
+    "win_rate_ci_high": 0.85,
+    "p_boot": 0.1593840615938406,
+    "p_boot_tail_count": 796,
+    "p_probe_sign": 0.21003961563110352,
+    "client_higher": 10,
+    "client_lower": 4,
+    "client_equal": 6,
+    "p_client_sign": 0.1795654296875
+   },
+   "summary-structured|M3": {
+    "n_pairs": 57,
+    "wins": 14,
+    "losses": 8,
+    "ties": 35,
+    "n_valid": 22,
+    "mean_diff": 0.08771929824561403,
+    "diff_ci_low": -0.08928571428571429,
+    "diff_ci_high": 0.2727272727272727,
+    "win_rate": 0.6363636363636364,
+    "win_rate_ci_low": 0.4117647058823529,
+    "win_rate_ci_high": 0.8421052631578947,
+    "p_boot": 0.38916108389161086,
+    "p_boot_tail_count": 1945,
+    "p_probe_sign": 0.28627872467041016,
+    "client_higher": 9,
+    "client_lower": 5,
+    "client_equal": 6,
+    "p_client_sign": 0.4239501953125
+   },
+   "summary-oracle|M2": {
+    "n_pairs": 58,
+    "wins": 20,
+    "losses": 7,
+    "ties": 31,
+    "n_valid": 27,
+    "mean_diff": 0.22413793103448276,
+    "diff_ci_low": 0.03508771929824561,
+    "diff_ci_high": 0.40359054415700146,
+    "win_rate": 0.7407407407407407,
+    "win_rate_ci_low": 0.5516810344827586,
+    "win_rate_ci_high": 0.8888888888888888,
+    "p_boot": 0.020397960203979604,
+    "p_boot_tail_count": 101,
+    "p_probe_sign": 0.0191572904586792,
+    "client_higher": 10,
+    "client_lower": 4,
+    "client_equal": 6,
+    "p_client_sign": 0.1795654296875
+   },
+   "summary-oracle|M3": {
+    "n_pairs": 58,
+    "wins": 28,
+    "losses": 7,
+    "ties": 23,
+    "n_valid": 35,
+    "mean_diff": 0.39655172413793105,
+    "diff_ci_low": 0.1864406779661017,
+    "diff_ci_high": 0.5833333333333334,
+    "win_rate": 0.8,
+    "win_rate_ci_low": 0.6666666666666666,
+    "win_rate_ci_high": 0.9230769230769231,
+    "p_boot": 0.00039996000399960006,
+    "p_boot_tail_count": 1,
+    "p_probe_sign": 0.0005082604475319386,
+    "client_higher": 16,
+    "client_lower": 1,
+    "client_equal": 3,
+    "p_client_sign": 0.000274658203125
+   },
+   "structured-oracle|M2": {
+    "n_pairs": 59,
+    "wins": 15,
+    "losses": 8,
+    "ties": 36,
+    "n_valid": 23,
+    "mean_diff": 0.11864406779661017,
+    "diff_ci_low": -0.06896551724137931,
+    "diff_ci_high": 0.29310344827586204,
+    "win_rate": 0.6521739130434783,
+    "win_rate_ci_low": 0.4090909090909091,
+    "win_rate_ci_high": 0.8823529411764706,
+    "p_boot": 0.23817618238176183,
+    "p_boot_tail_count": 1190,
+    "p_probe_sign": 0.21003961563110352,
+    "client_higher": 9,
+    "client_lower": 4,
+    "client_equal": 7,
+    "p_client_sign": 0.266845703125
+   },
+   "structured-oracle|M3": {
+    "n_pairs": 59,
+    "wins": 21,
+    "losses": 9,
+    "ties": 29,
+    "n_valid": 30,
+    "mean_diff": 0.2542372881355932,
+    "diff_ci_low": 0.01694915254237288,
+    "diff_ci_high": 0.48333333333333334,
+    "win_rate": 0.7,
+    "win_rate_ci_low": 0.5,
+    "win_rate_ci_high": 0.875,
+    "p_boot": 0.0443955604439556,
+    "p_boot_tail_count": 221,
+    "p_probe_sign": 0.04277394525706768,
+    "client_higher": 11,
+    "client_lower": 5,
+    "client_equal": 4,
+    "p_client_sign": 0.210113525390625
+   },
+   "none-oracle|M2": {
+    "n_pairs": 58,
+    "wins": 10,
+    "losses": 20,
+    "ties": 28,
+    "n_valid": 30,
+    "mean_diff": -0.1724137931034483,
+    "diff_ci_low": -0.3620689655172414,
+    "diff_ci_high": 0.017543859649122806,
+    "win_rate": 0.3333333333333333,
+    "win_rate_ci_low": 0.14285714285714285,
+    "win_rate_ci_high": 0.5172413793103449,
+    "p_boot": 0.09519048095190481,
+    "p_boot_tail_count": 475,
+    "p_probe_sign": 0.09873714670538902,
+    "client_higher": 4,
+    "client_lower": 11,
+    "client_equal": 5,
+    "p_client_sign": 0.11846923828125
+   },
+   "none-oracle|M3": {
+    "n_pairs": 58,
+    "wins": 24,
+    "losses": 11,
+    "ties": 23,
+    "n_valid": 35,
+    "mean_diff": 0.1896551724137931,
+    "diff_ci_low": 0.0,
+    "diff_ci_high": 0.3728813559322034,
+    "win_rate": 0.6857142857142857,
+    "win_rate_ci_low": 0.5625,
+    "win_rate_ci_high": 0.8064516129032258,
+    "p_boot": 0.0575942405759424,
+    "p_boot_tail_count": 287,
+    "p_probe_sign": 0.04095959151163697,
+    "client_higher": 10,
+    "client_lower": 4,
+    "client_equal": 6,
+    "p_client_sign": 0.1795654296875
+   }
+  }
+ }
+}
